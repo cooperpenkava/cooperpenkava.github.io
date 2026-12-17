@@ -25,18 +25,18 @@ _**Skills Used:**_
   </a>
 </div>
 
-For my Design for Manufacturing class, another student and I made an injection mold for dice, comprised of two halves that interfaced tightly together with a sprue and runners that allowed plastic to flow into the cavity.
+For my Design for Manufacturing class, another student and I made an injection mold for dice, with a sprue and runners that allowed plastic to flow from an injection molder into the dice cavities.
 
-Given that the two pieces came together to act as a paper punch, we built our design requirements around this. Our design needed to:
-have a positive and negative feature close enough to punch the paper
+Given that the two pieces had to come together to act as an injection mold, we built our design requirements around this. Our design needed to:
+* Interface together with (virtually) no gap
 * Accommodate a sprue hole located in the direct center of the mold
-* 
-* be manufacturable from two pieces of 3"x3"x1.25" Aluminum square stock
+* Be manufacturable from two pieces of 4"x6"x2" aluminum square stock
 * Mold must be manufacturable entirely on the CNC Mill
-* Consist of only two distinct pieces after assembly (any dowel pins used must be permanently fixed to a block
+* Consist of only two distinct pieces after assembly (any dowel pins used must be permanently fixed to a block)
 * External parts (i.e. dowel/diamond pins) may only be fixed with fits - no adhesives.
+* All cavity surfaces must have at least 5 degree draft
 
-The design worked! The press fit on the bottom piece was executed correctly, and the locational tolerancing of the dowels was effective in ensuring our sliding fit held true. The level of clearance selected and perpendicularity of the star positive and negative features was effective in cutting paper. Photograph of the final product Photographs of the manufacturing process CAD/renderings of your design CAM tool paths Exploded assembly drawing (see this tutorial for more on exploded views) Dimensioned drawings of final parts using GDT principles Any graphs or other analysis you completed
+The design worked! One of our personal goals for the project was to incorporate the recycling of PLA 3D prints into the process. We found varying success in this goal, and across dozens of shots, we got 4 PLA dice without any defects. When we purged the machine and loaded in ABS in preparation for the next group, the first and only all ABS shot made 4 dice without any defects. The press fit on the bottom piece was executed correctly, and the locational tolerancing of the dowels was effective in ensuring our sliding fit held true. The level of clearance selected and perpendicularity of the star positive and negative features was effective in cutting paper. Photograph of the final product Photographs of the manufacturing process CAD/renderings of your design CAM tool paths Exploded assembly drawing (see this tutorial for more on exploded views) Dimensioned drawings of final parts using GDT principles Any graphs or other analysis you completed
 
 There were three main challenges we faced in designing this punch.
 
