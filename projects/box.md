@@ -38,13 +38,6 @@ Additionally, as part of the class, we had additional given requirements. Our de
  - External parts (i.e. dowel/diamond pins) may only be fixed with fits - no adhesives.
 
 The design worked! The press fit on the bottom piece was executed correctly, and the locational tolerancing of the dowels was effective in ensuring our sliding fit held true. The level of clearance selected and perpendicularity of the star positive and negative features was effective in cutting paper.
-    Photograph of the final product
-    Photographs of the manufacturing process
-    CAD/renderings of your design
-    CAM tool paths
-    Exploded assembly drawing (see this tutorial for more on exploded views)
-    Dimensioned drawings of final parts using GDT principles
-    Any graphs or other analysis you completed
     
 There were three main challenges we faced in designing this punch.
 1. Locational Tolerancing  
