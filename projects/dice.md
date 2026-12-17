@@ -4,28 +4,28 @@ title: Injection Molded Dice
 ---
 
 _**Skills Used:**_
- - **_DFM_**
- - **_DFM_**
+ - **_Flow Analysis_**
+ - **_3D CNC Milling_**
  - **_DFM_**
  - _**DFM**_
  - _**DFM**_
 
 <div class="gallery-hero">
-  <a href="/assets/COUCH-images/COUCH-big.jpg" class="glightbox" data-gallery="my-gallery">
-    <img src="/assets/COUCH-images/COUCH-big.jpg" class="hero-main" alt="Main Image">
+  <a href="/assets/dice-images/dice-big.JPG" class="glightbox" data-gallery="my-gallery">
+    <img src="/assets/dice-images/dice-big.JPG" class="hero-main" alt="Main Image">
   </a>
-  <a href="/assets/COUCH-images/COUCH-1.jpg" class="glightbox" data-gallery="my-gallery">
-    <img src="/assets/COUCH-images/COUCH-1.jpg" class="thumb" alt="Thumbnail 1">
+  <a href="/assets/dice-images/dice-1.png" class="glightbox" data-gallery="my-gallery">
+    <img src="/assets/dice-images/dice-1.png" class="thumb" alt="Thumbnail 1">
   </a>
-  <a href="/assets/COUCH-images/COUCH-2.gif" class="glightbox" data-gallery="my-gallery">
-    <img src="/assets/COUCH-images/COUCH-2.gif" class="thumb" alt="Thumbnail 2">
+  <a href="/assets/dice-images/dice-2.jpeg" class="glightbox" data-gallery="my-gallery">
+    <img src="/assets/dice-images/dice-2.jpeg" class="thumb" alt="Thumbnail 2">
   </a>
-  <a href="/assets/COUCH-images/COUCH-3.jpg" class="glightbox" data-gallery="my-gallery">
-    <img src="/assets/COUCH-images/COUCH-3.jpg" class="thumb" alt="Thumbnail 3">
+  <a href="/assets/dice-images/dice-3.png" class="glightbox" data-gallery="my-gallery">
+    <img src="/assets/dice-images/dice-3.png" class="thumb" alt="Thumbnail 3">
   </a>
 </div>
 
-For my Design for Manufacturing class, another student and I made a star shaped paper punch, comprised of a negative and positive feature that went together via two dowel pins.
+For my Design for Manufacturing class, another student and I made an injection mold for dice, comprised of two halves that interfaced tightly together with a sprue and runners that allowed plastic to flow into the cavity.
 
 Given that the two pieces came together to act as a paper punch, we built our design requirements around this. Our design needed to:
 have a positive and negative feature close enough to punch the paper
