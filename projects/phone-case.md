@@ -42,11 +42,11 @@ When casting, we would mold release the silicone mold, then take a vacuum formed
 It took 3 casts, but our third finally worked! The first involved finding out it was too viscous to use the funnels and inlet holes, the second, we changed plastics, but it came out much too rigid, and the third we changed back again, and it was just right. The vacuum form plastic created better than a (virtually) zero degree draft, even despite the side holes, but this still fit within our design, because the soft urethane went over in and kept that in place while holding onto the phone.
 
 There were three main challenges we faced in designing this phone case:
-1. Negative Drafts/Lip
+1. Negative Drafts/Lip  
    The first of these problems was that we wanted to produce a shape that had a hollow hemicircle cross section - this required some thoughtful design work and materials that could withstand some deflection. We addressed this with the vacuum formed piece with holes that routed to the side, as mentioned above. And for the silicone mold, again, as mentioned above, we wanted to get rid of an ugly parting line, so we had the entire positive phone volume on one half of the mold and the entire negative of the phone case on the other. Both of these parts, though, needed material choices to fit our design.
-2. Material Choice
+2. Material Choice  
    Material choice was paramount to the success of this project. For the vacuum formed plastic piece, we used a sheet of PETG, which of the materials we had in house, was going to give us the best chance of melt around the 3D printed mold and, for the same reasons, would be most compliant, allowing a little flexture when removing it from the mold. We wanted a soft plastic to absorb impacts when dropping the phone. We also wanted this to accommodate the parting line placement mentioned above, which required a material that could stretch or flex off of the phone shape. We initially identified Eco-Flex 30 based on its durometer, but we double checked it with an Eco-Flex sampler, and found that Eco-Flex 40 was a bit more preferable in that it felt less gummy, had picked up less dust over years of use, and was still squishy enough to achieve our design goals.  
-3. Pot Life
+3. Pot Life  
    Unfortunately, we needed to move quickly. Eco-Flex has a pot life of 3 minutes. This meant that we had to organize our workspace very well, and also that waiting for the viscous material to flow through the small funnels was a non option. This is why we opted for the "pour and smash" method and then rapidly put it into the vacuum chamber to remove bubbles as quickly as possible.
 
 Our cost analysis is as follows:  
