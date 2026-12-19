@@ -4,7 +4,7 @@ title: projects
 permalink: /projects/
 ---
 
-div class="project-list">
+<div class="project-list">
   <div class="project-item">
     <a href="/projects/dice">PLA Injection Mold Dice →</a>
     <img src="assets/box-header.jpg" alt="PLA Injection Mold Dice" class="hover-image">
